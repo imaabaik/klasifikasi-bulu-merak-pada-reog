@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS reog_db;
+CREATE USER IF NOT EXISTS 'reog'@'localhost' IDENTIFIED BY 'reog123';
+CREATE USER IF NOT EXISTS 'reog'@'127.0.0.1' IDENTIFIED BY 'reog123';
+GRANT ALL ON reog_db.* TO 'reog'@'localhost';
+GRANT ALL ON reog_db.* TO 'reog'@'127.0.0.1';
+USE reog_db;
+CREATE TABLE IF NOT EXISTS riwayat (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  waktu DATETIME DEFAULT CURRENT_TIMESTAMP,
+  nama_file VARCHAR(255),
+  hasil VARCHAR(50),
+  skor DECIMAL(5,2)
+);

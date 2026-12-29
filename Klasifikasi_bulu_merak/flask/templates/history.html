@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Riwayat</title></head>
+<body>
+  <h2>Riwayat Klasifikasi</h2>
+  <p><a href="/">Kembali</a></p>
+  <table border="1" cellpadding="5">
+    <tr><th>No</th><th>Waktu (UTC)</th><th>Nama file</th><th>Hasil</th><th>Skor (%)</th></tr>
+    {% for r in data %}
+    <tr><td>{{ loop.index }}</td><td>{{ r.waktu }}</td><td>{{ r.nama_file }}</td><td>{{ r.hasil }}</td><td>{{ r.skor }}</td></tr>
+    {% else %}
+    <tr><td colspan="5">Belum ada data</td></tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

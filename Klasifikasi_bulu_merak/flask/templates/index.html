@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Klasifikasi Bulu Reog</title></head>
+<body>
+  <h2>Klasifikasi Bulu Reog</h2>
+  <p><a href="/history">Lihat riwayat</a></p>
+  <form method="post" enctype="multipart/form-data">
+    <input type="file" name="gambar" accept="image/jpeg,image/png" required>
+    <button type="submit">Klasifikasikan</button>
+  </form>
+  {% if foto %}<p><img src="data:image/jpeg;base64,{{ foto }}" alt="Foto" width="200"></p>{% endif %}
+  {% if hasil %}<p>Hasil: <b>{{ hasil }}</b></p>{% endif %}
+</body>
+</html>
